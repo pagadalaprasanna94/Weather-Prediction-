@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>🌤 Weather Checker</h1>
+        <form method="POST">
+            <input type="text" name="city" placeholder="Enter city name" value="{{ city_input }}" required>
+            <button type="submit">Check Weather</button>
+        </form>
+
+        {% if weather %}
+            {% if weather.error %}
+                <div class="weather-card error">
+                    <p>{{ weather.error }}</p>
+                </div>
+            {% else %}
+                <div class="weather-card {{ weather.weather|lower }}">
+                    <p><b>Temperature:</b> {{ weather.temperature }} °C</p>
+                    <p><b>Weather:</b> {{ weather.weather }}</p>
+                </div>
+            {% endif %}
+        {% endif %}
+    </div>
+</body>
+</html>

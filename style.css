@@ -1,0 +1,122 @@
+/* General body */
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to right, #74ebd5, #ACB6E5); /* colorful gradient */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Container for the app */
+.container {
+    background-color: rgba(255,255,255,0.95);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.3);
+    text-align: center;
+    width: 350px;
+    transition: transform 0.3s ease;
+}
+
+.container:hover {
+    transform: scale(1.02);
+}
+
+/* Heading */
+h1 {
+    margin-bottom: 20px;
+    color: #333;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+}
+
+/* Input field */
+input[type=text] {
+    padding: 10px;
+    width: 70%;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    transition: border 0.3s;
+}
+
+input[type=text]:focus {
+    border: 2px solid #4facfe;
+    outline: none;
+}
+
+/* Button */
+button {
+    padding: 10px 20px;
+    background-color: #4facfe;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #00f2fe;
+}
+
+/* Weather card general */
+.weather-card {
+    margin-top: 20px;
+    padding: 25px;
+    border-radius: 15px;
+    color: white;
+    font-weight: bold;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.weather-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.3);
+}
+
+/* Weather-specific colors */
+.weather-card.sunny {
+    background: linear-gradient(to right, #f9d71c, #fdd835);
+    color: #333;
+}
+
+.weather-card.rainy {
+    background: linear-gradient(to right, #4a90e2, #357ab8);
+}
+
+.weather-card.cloudy {
+    background: linear-gradient(to right, #95a5a6, #7f8c8d);
+}
+
+.weather-card.thunderstorm {
+    background: linear-gradient(to right, #34495e, #2c3e50);
+}
+
+.weather-card.mist {
+    background: linear-gradient(to right, #7f8c8d, #95a5a6);
+}
+
+.weather-card.fog {
+    background: linear-gradient(to right, #bdc3c7, #95a5a6);
+    color: #333;
+}
+
+.weather-card.haze {
+    background: linear-gradient(to right, #f39c12, #f1c40f);
+}
+
+/* Error card */
+.weather-card.error {
+    background: linear-gradient(to right, #e74c3c, #c0392b);
+    color: white;
+}
+
+/* Text inside weather card */
+.weather-card p {
+    font-size: 18px;
+    margin: 8px 0;
+}
